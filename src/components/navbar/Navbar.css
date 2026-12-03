@@ -1,0 +1,80 @@
+.site-nav {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 100;
+  will-change: transform;
+  background-color: transparent;
+  border-bottom: 1px solid transparent;
+  transition:
+    background-color 300ms ease,
+    border-color 300ms ease,
+    backdrop-filter 300ms ease;
+}
+
+/* Backdrop appears once scrolled past threshold */
+.site-nav.is-scrolled {
+  background-color: var(--color-accent-hover);
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  border-bottom-color: rgb(0 0 0 / 0.06);
+}
+
+.site-nav__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  height: 64px;              /* keep in sync with NAV_OFFSET */
+  max-width: 72rem;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 2rem);
+}
+
+.site-nav__logo {
+  font-weight: 700;
+  text-decoration: none;
+  color: inherit;
+}
+
+.site-nav__list {
+  display: flex;
+  gap: clamp(0.75rem, 2vw, 1.5rem);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-nav__link {
+  position: relative;
+  text-decoration: none;
+  color: inherit;
+  opacity: 0.7;
+  transition: opacity 200ms ease;
+}
+
+.site-nav__link:hover,
+.site-nav__link:focus-visible {
+  opacity: 1;
+}
+
+.site-nav__link.is-active {
+  opacity: 1;
+}
+
+.site-nav__link.is-active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 2px;
+  background: currentColor;
+  border-radius: 1px;
+}
+
+@media (max-width: 640px) {
+  .site-nav__list {
+    gap: 0.5rem;
+    font-size: 0.875rem;
+  }
+}

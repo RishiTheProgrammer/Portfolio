@@ -14,7 +14,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 This repository is a personal portfolio built with Next.js, React, CSS, and a focus on polished, responsive presentation. Use the existing project structure and conventions; inspect relevant files before making changes.
 
-The current `package.json` defines Next.js, React, and React DOM. Before using Motion, GSAP, or Bootstrap APIs, check `package.json` and the lockfile to confirm the package is installed and identify its version. Do not assume a library is available just because it is part of the intended stack; do not add or upgrade dependencies unless the task calls for it.
+The current `package.json` defines Next.js, React, React DOM, Motion, GSAP, and Bootstrap. Use these dependencies for future refines and feature if the task calls its. Do not assume a library is available just because it is part of the intended stack; do not add or upgrade dependencies unless the task calls for it.
 
 ## Before making changes
 
