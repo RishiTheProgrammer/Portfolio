@@ -19,7 +19,7 @@ const inter = Inter({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://rishisportfolio.vercel.app"),
+  metadataBase: new URL("https://rishiprogrammer.vercel.app"),
   title: {
     default: "Rishi | Creative Developer",
     template: "%s | Rishi",
