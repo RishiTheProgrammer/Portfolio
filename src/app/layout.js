@@ -5,7 +5,7 @@ import BootstrapClient from "@/components/BootstrapClient";
 import "./globals.css";
 import Navbar from "@/components/navbar/navbar";
 import SmoothScroll from "@/components/smooth-scroll/SmoothScroll";
-
+import NAV_LINKS from "@/constants/nav-link";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -54,7 +54,7 @@ export const metadata = {
     type: "website",
     images: [
       {
-        url: "./images/og-image.png",
+        url: "/og-image.png",
         width: 1200,
         height: 630,
         alt: "Rishi | Creative Developer Portfolio",
@@ -66,7 +66,7 @@ export const metadata = {
     title: "Rishi | Creative Developer",
     description:
       "Explore Rishi's portfolio, projects, technical skills, and journey as a creative developer.",
-    images: ["./images/og-image.png"],
+    images: ["/og-image.png"],
   },
 };
 
@@ -74,13 +74,6 @@ export const viewport = {
   themeColor: "#1D1616",
   colorScheme: "dark",
 };
-
-export const NAV_LINKS = [
-  { href: "#hero",    label: "Home"     },
-  { href: "#about",   label: "About"    },
-  { href: "#work",    label: "Work"     },
-  { href: "#contact", label: "Contact"  },
-];
 
 export default function RootLayout({ children }) {
   return (
