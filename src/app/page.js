@@ -5,7 +5,7 @@ export default function Home(){
   return (
     <main>
       <Hero />
-      <section className="vh-100 d-flex align-items-center justify-content-center" id="contact"><h1>CONTACT</h1></section>
+      <section className="vh-100 d-flex align-items-center justify-content-center" id="contact"><h2>CONTACT</h2></section>
     </main>
   )
 }
