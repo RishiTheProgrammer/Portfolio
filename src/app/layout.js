@@ -110,6 +110,18 @@ const structuredData = {
         "@id": "https://rishiprogrammer.vercel.app/#person",
       },
     },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://rishiprogrammer.vercel.app/#profilepage",
+      "url": "https://rishiprogrammer.vercel.app/",
+      "name": "Rishi Sajnani | Creative Developer",
+      "isPartOf": {
+        "@id": "https://rishiprogrammer.vercel.app/#website"
+      },
+      "mainEntity": {
+        "@id": "https://rishiprogrammer.vercel.app/#person"
+      }
+    }
   ],
 };
 
