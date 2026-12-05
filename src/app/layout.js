@@ -56,7 +56,7 @@ export const metadata = {
       {
         url: "/og-image.png",
         width: 1200,
-        height: 630,
+        height: 675,
         alt: "Rishi | Creative Developer Portfolio",
       },
     ],
@@ -75,10 +75,55 @@ export const viewport = {
   colorScheme: "dark",
 };
 
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://rishiprogrammer.vercel.app/#person",
+      name: "Rishi Sajnani",
+      url: "https://rishiprogrammer.vercel.app/",
+      jobTitle: "Creative Developer",
+      description:
+        "Creative developer building responsive websites and thoughtful web experiences.",
+      knowsAbout: [
+        "JavaScript",
+        "React",
+        "Next.js",
+        "GSAP",
+        "Bootstrap",
+        "Frontend Development",
+      ],
+      sameAs: [
+        "https://github.com/RishiTheProgrammer",
+      ],
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://rishiprogrammer.vercel.app/#website",
+      url: "https://rishiprogrammer.vercel.app/",
+      name: "Rishi Portfolio",
+      description:
+        "Explore Rishi's portfolio, projects, technical skills, and journey as a creative developer.",
+      inLanguage: "en",
+      publisher: {
+        "@id": "https://rishiprogrammer.vercel.app/#person",
+      },
+    },
+  ],
+};
+
+
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${outfit.variable} ${inter.variable}`}>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
+          }}
+        />
         <Navbar links={NAV_LINKS} />
         <SmoothScroll>{children}</SmoothScroll>
         <BootstrapClient />
